@@ -2,7 +2,7 @@
 ### Hi there, I'm Usmonbek! 👋
 
 🎓 **Cybersecurity student at TUIT (Tashkent University of Information Technologies)**  
-🌍 Building a **Global Bridge** — connecting tech-enthusiast students across **world**  
+🌍 Building a **Global Bridge** — connecting tech-enthusiast students across ** the world**  
 🚀 Aspiring **GDG on Campus Lead** | Community Builder & Problem Solver  
 
 ---
